@@ -8,7 +8,7 @@
 **masecla.core.anticaps.bypass** - Allows the player to bypass the AntiCaps restriction
 
 # PMs
-**masecla.core.pm.use** - Allows the user to send PMs
+**masecla.core.pm.use** - Allows the user to send PMs<br>
 **masecla.core.pm.usecolors** - Allows the user to send colors in PMs
 
 # Misc
