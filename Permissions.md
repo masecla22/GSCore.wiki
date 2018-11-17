@@ -22,11 +22,11 @@
 **masecla.core.warps.teleport.<warp>** - Access to the command /warp <warp><br>
 
 # Kits
-**masecla.core.kits.create** - Create a kit.
-**masecla.core.kits.giveother** - Give a kit to someone else.
-**masecla.core.kits.use.<kit>** - Permission to use the <kit> kit.
+**masecla.core.kits.create** - Create a kit.<br>
+**masecla.core.kits.giveother** - Give a kit to someone else.<br>
+**masecla.core.kits.use.<kit>** - Permission to use the <kit> kit.<br>
 **masecla.core.kits.cooldown.bypass.<kit>** - Permission to bypass the cooldown for <kit>.
 
 # Spawn commands
-**masecla.core.spawn.set** - Use the /setspawn commands.
+**masecla.core.spawn.set** - Use the /setspawn commands.<br>
 **masecla.core.spawn.teleport** - Use the /spawn command.
