@@ -16,7 +16,7 @@
 **masecla.core.command** - Allows the user to use the main command of the core
 
 # Kits
-**masecla.core.warps.delete** - Access to the command /delwarp
-**masecla.core.warps.create** - Access to the command /setwarp
-**masecla.core.warps.list** - Access to the command /warps
-**masecla.core.warps.teleport.<warp>** - Access to the command /warp <warp>
+**masecla.core.warps.delete** - Access to the command /delwarp<br>
+**masecla.core.warps.create** - Access to the command /setwarp<br>
+**masecla.core.warps.list** - Access to the command /warps<br>
+**masecla.core.warps.teleport.<warp>** - Access to the command /warp <warp><br>
