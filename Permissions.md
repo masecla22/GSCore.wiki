@@ -15,7 +15,7 @@
 **masecla.core.reload** - Allows the user to reload the config
 **masecla.core.command** - Allows the user to use the main command of the core
 
-#Kits
+# Kits
 **masecla.core.warps.delete** - Access to the command /delwarp
 **masecla.core.warps.create** - Access to the command /setwarp
 **masecla.core.warps.list** - Access to the command /warps
