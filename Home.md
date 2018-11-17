@@ -4,6 +4,6 @@ The main things you will need are permissions and commands. Both can be found he
 <br><br><br>
 Before you go! My test server was kindly provided by FutureNode! They are an awesome company to work with! If you are looking for a decent host, that actually understands their user, check them out! Here are some useful links!
 
-Home: (https://futurenode.host/)
-Client Area: (https://billing.futurenode.host/)
-Discord: (https://discord.gg/49jtp3C)
+**Home** -> (https://futurenode.host/) <br>
+**Client Area** -> (https://billing.futurenode.host/)<br>
+**Discord** -> (https://discord.gg/49jtp3C)<br>
