@@ -12,7 +12,7 @@
 **masecla.core.pm.usecolors** - Allows the user to send colors in PMs
 
 # Misc
-**masecla.core.reload** - Allows the user to reload the config
+**masecla.core.reload** - Allows the user to reload the config<br>
 **masecla.core.command** - Allows the user to use the main command of the core
 
 # Kits
