@@ -1,23 +1,22 @@
+# Chat Control
+**masecla.core.mutechat.use** - Allows the player to use the /cm command
+**masecla.core.clearchat.use** - Allows the player to use the /cc command
+**masecla.core.mutechat.bypass** - Allows the player to bypass the chat mute
+**masecla.core.clearchat.bypass** - Anyone with this permission won't be affected by the /cc command
+**masecla.core.antispam.bypass** - Allows the player to bypass the AntiSpam protection
+**masecla.core.slowmode.bypass** - Allows the player to bypass the slowmode restriction
+**masecla.core.anticaps.bypass** - Allows the player to bypass the AntiCaps restriction
 
-#Chat Control
-masecla.core.mutechat.use - Allows the player to use the /cm command
-masecla.core.clearchat.use - Allows the player to use the /cc command
-masecla.core.mutechat.bypass - Allows the player to bypass the chat mute
-masecla.core.clearchat.bypass - Anyone with this permission won't be affected by the /cc command
-masecla.core.antispam.bypass - Allows the player to bypass the AntiSpam protection
-masecla.core.slowmode.bypass - Allows the player to bypass the slowmode restriction
-masecla.core.anticaps.bypass - Allows the player to bypass the AntiCaps restriction
+# PMs
+**masecla.core.pm.use** - Allows the user to send PMs
+**masecla.core.pm.usecolors** - Allows the user to send colors in PMs
 
-#PMs
-masecla.core.pm.use - Allows the user to send PMs
-masecla.core.pm.usecolors - Allows the user to send colors in PMs
-
-#Misc
-masecla.core.reload - Allows the user to reload the config
-masecla.core.command - Allows the user to use the main command of the core
+# Misc
+**masecla.core.reload** - Allows the user to reload the config
+**masecla.core.command** - Allows the user to use the main command of the core
 
 #Kits
-masecla.core.warps.delete - Access to the command /delwarp
-masecla.core.warps.create - Access to the command /setwarp
-masecla.core.warps.list - Access to the command /warps
-masecla.core.warps.teleport.<warp> - Access to the command /warp <warp>
+**masecla.core.warps.delete** - Access to the command /delwarp
+**masecla.core.warps.create** - Access to the command /setwarp
+**masecla.core.warps.list** - Access to the command /warps
+**masecla.core.warps.teleport.<warp>** - Access to the command /warp <warp>
