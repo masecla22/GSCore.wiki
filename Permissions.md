@@ -2,7 +2,7 @@
 **masecla.core.mutechat.use** - Allows the player to use the /cm command
 **masecla.core.clearchat.use** - Allows the player to use the /cc command
 **masecla.core.mutechat.bypass** - Allows the player to bypass the chat mute
-**masecla.core.clearchat.bypass** - Anyone with this permission won't be affected by the /cc command
+**masecla.core.clearchat.bypass** - Anyone with this permission won't be affected by the /cc command<br>
 **masecla.core.antispam.bypass** - Allows the player to bypass the AntiSpam protection
 **masecla.core.slowmode.bypass** - Allows the player to bypass the slowmode restriction
 **masecla.core.anticaps.bypass** - Allows the player to bypass the AntiCaps restriction
