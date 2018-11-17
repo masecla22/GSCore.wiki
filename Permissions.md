@@ -15,8 +15,18 @@
 **masecla.core.reload** - Allows the user to reload the config<br>
 **masecla.core.command** - Allows the user to use the main command of the core
 
-# Kits
+# Warps
 **masecla.core.warps.delete** - Access to the command /delwarp<br>
 **masecla.core.warps.create** - Access to the command /setwarp<br>
 **masecla.core.warps.list** - Access to the command /warps<br>
 **masecla.core.warps.teleport.<warp>** - Access to the command /warp <warp><br>
+
+# Kits
+**masecla.core.kits.create** - Create a kit.
+**masecla.core.kits.giveother** - Give a kit to someone else.
+**masecla.core.kits.use.<kit>** - Permission to use the <kit> kit.
+**masecla.core.kits.cooldown.bypass.<kit>** - Permission to bypass the cooldown for <kit>.
+
+# Spawn commands
+**masecla.core.spawn.set** - Use the /setspawn commands.
+**masecla.core.spawn.teleport** - Use the /spawn command.
